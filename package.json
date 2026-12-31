@@ -1,0 +1,17 @@
+{
+  "name": "atlas-brave-playwright",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A small local-first Playwright helper for controlled Brave browser automation.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/browser.test.js",
+    "check": "node --check src/browser.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "1.66.0"
+  }
+}
